@@ -2,13 +2,13 @@
   "tolerance": 0.1,
   "langs": {
     "go": {
-      "commit": "01c30fd8bbcbde6c15bb5c3bd7f4b693c605b5ae",
-      "run_id": 49083338469,
+      "commit": "2e8436b7dccab928f9ed34fa377eacd7426f4af9",
+      "run_id": 50979472843,
       "areas": {
         "tui/internal/ui": {
-          "percent": 88.5,
-          "lines": 18592,
-          "covered": 16454
+          "percent": 88.61,
+          "lines": 19016,
+          "covered": 16850
         },
         "tui/other": {
           "percent": 83.29,
